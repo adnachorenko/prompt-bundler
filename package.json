@@ -1,0 +1,17 @@
+{
+  "name": "prompt-bundler",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Resolve prompt partials into one markdown bundle.",
+  "author": "Maya Harper",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/bundle.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/bundle.test.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "bundle": "node --experimental-strip-types src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
